@@ -1,0 +1,38 @@
+[
+  {
+    "Prompt": "Analyze the sentiment of the following Yelp review and classify it as positive or negative.",
+    "sentiment_score": 0.87,
+    "reprompt_count": 1,
+    "productivity_score": 0.78,
+    "timestamp": "2026-02-15T10:12:33Z",
+    "used_topic": "Sentiment Analysis",
+    "prompt_IQ": 82
+  },
+  {
+    "Prompt": "Summarize the key themes from these restaurant reviews.",
+    "sentiment_score": 0.65,
+    "reprompt_count": 0,
+    "productivity_score": 0.91,
+    "timestamp": "2026-02-15T10:18:02Z",
+    "used_topic": "Text Summarization",
+    "prompt_IQ": 88
+  },
+  {
+    "Prompt": "Predict the star rating based on this cleaned review text.",
+    "sentiment_score": 0.92,
+    "reprompt_count": 2,
+    "productivity_score": 0.84,
+    "timestamp": "2026-02-15T10:25:47Z",
+    "used_topic": "Star Rating Prediction",
+    "prompt_IQ": 79
+  },
+  {
+    "Prompt": "Identify whether the review contains complaints about service or food quality.",
+    "sentiment_score": 0.41,
+    "reprompt_count": 1,
+    "productivity_score": 0.73,
+    "timestamp": "2026-02-15T10:31:19Z",
+    "used_topic": "Aspect-Based Sentiment Analysis",
+    "prompt_IQ": 85
+  }
+]
